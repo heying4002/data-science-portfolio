@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HE YING (MC631173) — Data Science Portfolio</title>
+<style>
+  :root{
+    --ink:#12212f; --muted:#5a6b7b; --line:#e2e8ee; --bg:#ffffff;
+    --accent:#0f5e9c; --accent-soft:#eef4fa; --card:#fbfcfd;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 22px}
+  header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#f7fafd,#ffffff)}
+  header .wrap{padding-top:40px;padding-bottom:34px}
+  h1{margin:0 0 6px;font-size:31px;letter-spacing:-.4px}
+  .sub{color:var(--muted);font-size:15px}
+  .meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  .tag{background:var(--accent-soft);color:var(--accent);border:1px solid #d6e6f4;
+       border-radius:999px;padding:3px 11px;font-size:13px}
+  h2{margin:44px 0 4px;font-size:21px;letter-spacing:-.2px}
+  h2 + .lead{color:var(--muted);margin:0 0 18px;font-size:15px}
+  h3{margin:0 0 4px;font-size:17px}
+  p{margin:10px 0}
+  .card{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:18px 20px;margin:16px 0}
+  .card .kicker{font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:600}
+  .card .when{color:var(--muted);font-size:13.5px;margin:2px 0 8px}
+  ul{margin:8px 0 8px 20px;padding:0}
+  li{margin:5px 0}
+  figure{margin:16px 0 6px}
+  figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+  figcaption{color:var(--muted);font-size:13.5px;margin-top:7px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:640px){.grid{grid-template-columns:1fr}}
+  .kv{margin:10px 0}
+  .kv b{display:inline-block;min-width:132px;color:var(--muted);font-weight:600;font-size:14px}
+  a{color:var(--accent)}
+  code{background:#f1f5f9;border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-size:13.5px}
+  .links a{display:block;padding:11px 14px;border:1px solid var(--line);border-radius:10px;
+           text-decoration:none;background:#fff;margin:9px 0}
+  .links a:hover{background:var(--accent-soft);border-color:#cfe2f3}
+  .links .lbl{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+  .links .url{font-size:14.5px;word-break:break-all}
+  footer{border-top:1px solid var(--line);margin-top:52px;color:var(--muted);font-size:13.5px}
+  footer .wrap{padding:20px 22px 46px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>HE YING — Data Science Portfolio</h1>
+    <div class="sub">Student ID: MC631173 &nbsp;·&nbsp; CISC7204 Data Science and Data Visualization &nbsp;·&nbsp; 2026/2027 Semester 1</div>
+    <div class="meta">
+      <span class="tag">Python</span>
+      <span class="tag">pandas · NumPy</span>
+      <span class="tag">statsmodels</span>
+      <span class="tag">Matplotlib</span>
+      <span class="tag">Data storytelling</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <h2>About Me</h2>
+  <p class="lead">Who I am and what this portfolio holds.</p>
+  <p>
+    I am <b>HE YING (MC631173)</b>, a student of CISC7204 Data Science and Data Visualization.
+    This portfolio collects the work I produced for the course: a team semester project on
+    crime and house prices in London boroughs, an individual regression project on wage
+    determinants, and the lab series from Assignments 01 and 02. It is meant to be read as a
+    single thread — the same questions recur across the projects: how do you clean a real,
+    messy public data set, choose a statistic that survives scrutiny, draw a figure that does
+    not mislead, and write down the limitation honestly.
+  </p>
+
+  <h2>Technical Skills</h2>
+  <p class="lead">Tools I actually used in these projects.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Data handling</h3>
+      <ul>
+        <li>pandas / NumPy: loading, tidying, joining multi-table public data</li>
+        <li>Time-series resampling, monthly-to-annual aggregation</li>
+        <li>Weighted aggregation and derived rate construction</li>
+        <li>Missing-value and sample-selection rules written down, not improvised</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Analysis &amp; visualisation</h3>
+      <ul>
+        <li>OLS regression with statsmodels; coefficient and residual diagnostics</li>
+        <li>Spearman rank correlation, permutation p-values, partial correlation</li>
+        <li>Matplotlib: scatter, bar, heatmap, rank-curve and small-multiple figures</li>
+        <li>Cairo's truthful / functional / beautiful / insightful check on every figure</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Project Showcase</h2>
+  <p class="lead">Three pieces of work, most recent first.</p>
+
+  <div class="card">
+    <div class="kicker">Semester Project · Team 05</div>
+    <h3>Crime and House Prices in London Boroughs</h3>
+    <div class="when">CISC7204 Class A · Team 05 · 2016–2018 cross-section of 32 boroughs</div>
+    <p>
+      <b>Question.</b> In London, do administrative areas with more recorded crime have lower
+      average house prices? <b>Answer.</b> Not in this cross-section. On the 2016–2018 means of
+      32 boroughs the rank correlation is <b>positive</b> (Spearman ρ = 0.47), the opposite of the
+      common-sense claim.
+    </p>
+    <p>
+      The project joins three public London Datastore tables — monthly borough house prices,
+      yearly population / earnings / jobs, and Metropolitan Police recorded-crime counts — into a
+      borough-year panel, then reduces it to a 32-row cross-section. The interesting part is not the
+      headline number but why it moves: median earnings tracks both price and crime, the sign of the
+      correlation depends on how the crime denominator is built (it crosses zero near a jobs weight
+      of k ≈ 1.22), and the inner and outer London boroughs do not behave alike (ρ ≈ +0.83 inside,
+      ≈ −0.29 outside). Offence types disagree as well — burglary stays positively correlated with
+      price even after earnings are controlled for, while arson and criminal damage turns negative.
+    </p>
+    <figure>
+      <img src="assets/fig1_baseline.png" alt="Crime rate against average price for 32 London boroughs, coloured by median earnings">
+      <figcaption><b>Figure 1.</b> Crime rate against average price, coloured by earnings.
+        ρ = 0.47 on n = 32 — the relationship runs the opposite way to the common-sense expectation.</figcaption>
+    </figure>
+    <div class="grid">
+      <figure>
+        <img src="assets/fig3_heatmap.png" alt="Rank-correlation heatmap among price, crime rate, earnings and jobs per resident">
+        <figcaption><b>Figure 2.</b> Rank correlations among price, crime rate, earnings and jobs per
+          resident — earnings moves with both sides of the headline pair.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/fig5_inner_outer.png" alt="Rank correlation split for inner and outer London boroughs">
+        <figcaption><b>Figure 3.</b> Inner London ρ ≈ +0.83 (n = 11) against outer London ρ ≈ −0.29
+          (n = 21) — one pooled coefficient hides two different places.</figcaption>
+      </figure>
+    </div>
+    <p>
+      <b>What I contributed.</b> Data assembly and the cleaning rules recorded in the codebook,
+      the rank-correlation and permutation tests, the denominator sensitivity curve, and the
+      figure set with its written Cairo checks.
+    </p>
+    <p>
+      <b>Repository.</b> <a href="https://github.com/heying4002/cisc7204-semester-project">github.com/heying4002/cisc7204-semester-project</a>
+      — notebook, data, codebook and figures.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="kicker">Individual Project · Assignment 01</div>
+    <h3>Wage Determinants by Age, Sex, Education and Occupation</h3>
+    <div class="when">IPUMS USA CPS-ASEC and ACS microdata · OLS, exploratory</div>
+    <p>
+      <b>Question.</b> How are individual wage-salary incomes associated with age, sex, education
+      and the average wage of a worker's occupation? Occupation-level weighted mean wages are
+      computed from ACS records with <code>PERWT</code> and merged onto CPS records by
+      <code>OCC</code>; records with the missing-wage code, non-positive wages or no matched
+      occupation mean are dropped.
+    </p>
+    <p>
+      The coefficient chart shows which associations are significant at the 5% level in this
+      specification, and the fitted-versus-observed and residual plots show clearly that a single
+      linear model does not explain individual wage variation. The write-up is explicit that these
+      are associations, not causal effects, and that experience, hours, industry, geography and
+      selection into employment are all unaddressed.
+    </p>
+    <p>
+      <b>Repository.</b> <a href="https://github.com/heying4002/data-science-project">github.com/heying4002/data-science-project</a>
+      — notebook, README, requirements and regression figures.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="kicker">Coursework · Assignments 01 and 02</div>
+    <h3>Guided Lab Series (Modules 01–05)</h3>
+    <div class="when">Jupyter notebooks, screenshots and zipped project spaces</div>
+    <p>
+      The lab series builds the vocabulary the two projects above depend on: pandas data
+      structures and indexing, grouped aggregation, joining, time series and text handling,
+      Plotly and interactive charting, dashboards, and the practice and final Module 05 projects.
+      Each lab is kept with its executed output and a screenshot of the results.
+    </p>
+    <p>
+      <b>Repository.</b> <a href="https://github.com/heying4002/CISC7204-MC631173-2026GitHub">github.com/heying4002/CISC7204-MC631173-2026GitHub</a>
+      — Assignment 01 and Assignment 02 notebooks.
+    </p>
+  </div>
+
+  <h2>Reflection</h2>
+  <p class="lead">What this portfolio demonstrates, and what I will improve next.</p>
+  <p>
+    This portfolio demonstrates that I can take a real, untidy public data set and carry it all
+    the way to a defensible conclusion. The London project is the clearest example: I joined three
+    separate London Datastore tables, wrote the sample rules down before running anything, and
+    ended up with a result that contradicted the intuition I started from — more crime does not go
+    with cheaper housing in this cross-section. Learning to report that honestly, instead of
+    quietly re-cutting the data until the expected answer appeared, is the single most useful thing
+    the course taught me. The wage-regression work taught the complementary lesson, that a
+    significant coefficient is not a causal claim, and that residual diagnostics are where a weak
+    model actually shows itself. Across both projects I also learned to treat the figure as an
+    argument: state the encodings, label the statistic, and check the chart against Cairo's
+    truthful, functional, beautiful and insightful criteria rather than trusting that it looks fine.
+  </p>
+  <p>
+    What I will improve next is depth in statistics and reproducibility. My tests so far are
+    descriptive and rank-based; I want to add proper uncertainty intervals and, where the design
+    allows, a defensible causal strategy instead of repeated bivariate correlations. I also want
+    every project to run end-to-end from a fresh environment, with pinned dependencies and a seeded
+    pipeline, so that a reader can regenerate my exact figures rather than take them on trust.
+    Finally I want to move beyond static Matplotlib output to interactive dashboards, and to write
+    shorter, sharper READMEs so the analysis is judged on the reasoning rather than on volume.
+  </p>
+
+  <h2>Links</h2>
+  <p class="lead">Everything referenced above, in one place.</p>
+  <div class="links">
+    <a href="https://github.com/heying4002/cisc7204-semester-project">
+      <span class="lbl">Semester project repository</span>
+      <span class="url">github.com/heying4002/cisc7204-semester-project</span>
+    </a>
+    <a href="https://github.com/heying4002/data-science-project">
+      <span class="lbl">Assignment 01 individual project</span>
+      <span class="url">github.com/heying4002/data-science-project</span>
+    </a>
+    <a href="https://github.com/heying4002/CISC7204-MC631173-2026GitHub">
+      <span class="lbl">Assignment 01 and 02 lab notebooks</span>
+      <span class="url">github.com/heying4002/CISC7204-MC631173-2026GitHub</span>
+    </a>
+    <a href="https://github.com/heying4002">
+      <span class="lbl">GitHub profile</span>
+      <span class="url">github.com/heying4002</span>
+    </a>
+  </div>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    HE YING (MC631173) · CISC7204 Data Science and Data Visualization · 2026/2027 Semester 1 ·
+    Published with GitHub Pages.
+  </div>
+</footer>
+
+</body>
+</html>
